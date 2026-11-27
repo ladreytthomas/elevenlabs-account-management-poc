@@ -1,0 +1,83 @@
+{
+  "status": "Documentary reconstruction, not an ElevenLabs export",
+  "analysis_model": "Gemini 2.5 Flash (development notes)",
+  "fields": [
+    {
+      "name": "stakeholder_role",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "account_health_status",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "expansion_opportunity_detected",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "key_feedback_summary",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "primary_products_used",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "identified_opportunities",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "blockers_or_pain_points",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "escalation_tier",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "recommended_am_next_steps",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "account_health_score",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "expansion_potential_score",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "churn_risk_score",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "assessment_confidence",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "scoring_rationale",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "business_objectives",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "expansion_qualification",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "customer_commitments",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "recommended_action_owner",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    },
+    {
+      "name": "am_executive_briefing",
+      "rule": "Evidence-based; unknown/null if unsupported. No invented customer facts."
+    }
+  ],
+  "independence_rule": "account health, expansion and churn must be assessed independently"
+}
